@@ -1,0 +1,9 @@
+﻿{
+    "startedAt":  "2026-12-02T06:47:25.6844821Z",
+    "recovered":  true,
+    "recoverySeconds":  26.53,
+    "domain":  "curable-divisive-lantern.ngrok-free.dev",
+    "oldPid":  11660,
+    "newPid":  20848,
+    "qrUnchanged":  true
+}

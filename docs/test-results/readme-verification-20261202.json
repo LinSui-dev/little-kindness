@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-02T06:12:58.847223+00:00",
+  "publicUrl": "https://public-entry.example.invalid",
+  "checks": {
+    "localPublic": 200,
+    "localAdmin": 200,
+    "publicHealth": 200,
+    "publicHome": 200,
+    "publicAssets": {
+      "/assets/index-D85GVm0r.js": 200,
+      "/assets/index-BBqXRSKp.css": 200
+    },
+    "configUrlMatches": true,
+    "activityStatus": "RUNNING",
+    "acceptsSubmissions": true,
+    "qrIsPng": true,
+    "qrMatchesFile": true,
+    "publicAdminStatus": 404,
+    "missingReadmeFiles": [],
+    "monitorHealthy": true,
+    "monitorAgeSeconds": 19.1
+  }
+}

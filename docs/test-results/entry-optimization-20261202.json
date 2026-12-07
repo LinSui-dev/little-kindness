@@ -1,0 +1,23 @@
+{
+  "requests": 2,
+  "statuses": [
+    200,
+    200
+  ],
+  "bootstrap": true,
+  "externalAssets": [
+    "/assets/index-DywzwbXG.js"
+  ],
+  "gzipBodyBytes": [
+    4234,
+    33854
+  ],
+  "encoding": [
+    "gzip",
+    "gzip"
+  ],
+  "cache": [
+    "no-cache",
+    "public, max-age=31536000, immutable"
+  ]
+}

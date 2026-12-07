@@ -1,0 +1,61 @@
+{
+  "publicUrl": "https://public-entry.example.invalid",
+  "startedAt": "2026-12-02T06:45:34.952673+00:00",
+  "completed": false,
+  "readOnly": true,
+  "providerHeaderUsed": true,
+  "requestedSeconds": 3600,
+  "probeIntervalSeconds": 15,
+  "probes": [
+    {
+      "at": "2026-12-02T06:45:53.325699+00:00",
+      "ok": true,
+      "status": 200,
+      "milliseconds": 267.52
+    },
+    {
+      "at": "2026-12-02T06:46:08.602688+00:00",
+      "ok": true,
+      "status": 200,
+      "milliseconds": 3466.4
+    },
+    {
+      "at": "2026-12-02T06:46:27.072611+00:00",
+      "ok": true,
+      "status": 200,
+      "milliseconds": 447.05
+    },
+    {
+      "at": "2026-12-02T06:46:42.532345+00:00",
+      "ok": true,
+      "status": 200,
+      "milliseconds": 457.45
+    },
+    {
+      "at": "2026-12-02T06:46:58.002137+00:00",
+      "ok": true,
+      "status": 200,
+      "milliseconds": 420.89
+    },
+    {
+      "at": "2026-12-02T06:47:13.436518+00:00",
+      "ok": true,
+      "status": 200,
+      "milliseconds": 582.46
+    }
+  ],
+  "firstVisits": {
+    "sessions": 200,
+    "success": 200,
+    "statuses": {
+      "200": 600
+    },
+    "errors": {},
+    "p50Ms": 10903.08,
+    "p95Ms": 15057.4,
+    "p99Ms": 15273.38
+  },
+  "soakStartedAt": "2026-12-02T06:45:53.325699+00:00",
+  "elapsedSeconds": 80.69,
+  "successfulProbes": 6
+}

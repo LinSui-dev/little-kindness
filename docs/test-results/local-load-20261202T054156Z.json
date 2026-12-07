@@ -1,0 +1,222 @@
+{
+  "scope": "Isolated local Uvicorn HTTP services; not public tunnel or real phones",
+  "runDirectory": "D:\\Mine\\code\\mentalHealth\\.runtime\\load-20261202T054156Z",
+  "stages": [
+    {
+      "name": "200 synchronized first visits (HTML + all entry JS/CSS)",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 3.76,
+      "statuses": {
+        "200": 200
+      },
+      "expectedResponses": 200,
+      "p50Ms": 2769.87,
+      "p95Ms": 3635.44,
+      "p99Ms": 3685.89
+    },
+    {
+      "name": "cycle 1: 200 synchronized submissions",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 1.197,
+      "statuses": {
+        "200": 200
+      },
+      "expectedResponses": 200,
+      "p50Ms": 574.85,
+      "p95Ms": 1039.55,
+      "p99Ms": 1094.77
+    },
+    {
+      "name": "cycle 1: 200 synchronized draws",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 1.096,
+      "statuses": {
+        "200": 200
+      },
+      "expectedResponses": 200,
+      "p50Ms": 523.24,
+      "p95Ms": 928.88,
+      "p99Ms": 958.99
+    },
+    {
+      "name": "cycle 2: 200 synchronized submissions",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 1.171,
+      "statuses": {
+        "200": 200
+      },
+      "expectedResponses": 200,
+      "p50Ms": 592.11,
+      "p95Ms": 1045.15,
+      "p99Ms": 1113.41
+    },
+    {
+      "name": "cycle 2: 200 synchronized draws",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 1.072,
+      "statuses": {
+        "200": 200
+      },
+      "expectedResponses": 200,
+      "p50Ms": 515.74,
+      "p95Ms": 930.05,
+      "p99Ms": 973.81
+    },
+    {
+      "name": "cycle 3: 200 synchronized submissions",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 1.077,
+      "statuses": {
+        "200": 200
+      },
+      "expectedResponses": 200,
+      "p50Ms": 534.67,
+      "p95Ms": 955.23,
+      "p99Ms": 1031.49
+    },
+    {
+      "name": "cycle 3: 200 synchronized draws",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 1.068,
+      "statuses": {
+        "200": 200
+      },
+      "expectedResponses": 200,
+      "p50Ms": 513.3,
+      "p95Ms": 910.93,
+      "p99Ms": 968.39
+    },
+    {
+      "name": "cycle 4: 200 synchronized submissions",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 1.067,
+      "statuses": {
+        "200": 200
+      },
+      "expectedResponses": 200,
+      "p50Ms": 515.93,
+      "p95Ms": 931.83,
+      "p99Ms": 1035.13
+    },
+    {
+      "name": "cycle 4: 200 synchronized draws",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 1.006,
+      "statuses": {
+        "200": 200
+      },
+      "expectedResponses": 200,
+      "p50Ms": 472.55,
+      "p95Ms": 854.86,
+      "p99Ms": 947.85
+    },
+    {
+      "name": "cycle 5: 200 synchronized submissions",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 1.077,
+      "statuses": {
+        "200": 200
+      },
+      "expectedResponses": 200,
+      "p50Ms": 535.41,
+      "p95Ms": 935.42,
+      "p99Ms": 1001.23
+    },
+    {
+      "name": "cycle 5: 200 synchronized draws",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 1.079,
+      "statuses": {
+        "200": 200
+      },
+      "expectedResponses": 200,
+      "p50Ms": 494.31,
+      "p95Ms": 885.86,
+      "p99Ms": 949.2
+    },
+    {
+      "name": "prepare mixed scenario: 200 submissions",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 1.112,
+      "statuses": {
+        "200": 200
+      },
+      "expectedResponses": 200,
+      "p50Ms": 532.95,
+      "p95Ms": 971.03,
+      "p99Ms": 1045.95
+    },
+    {
+      "name": "200 mixed requests + concurrent admin reads",
+      "requestsOrSessions": 205,
+      "elapsedSeconds": 1.046,
+      "statuses": {
+        "200": 205
+      },
+      "expectedResponses": 205,
+      "p50Ms": 501.33,
+      "p95Ms": 930.89,
+      "p99Ms": 982.68
+    },
+    {
+      "name": "complete mixed scenario remaining opportunities",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 0.998,
+      "statuses": {
+        "200": 200
+      },
+      "expectedResponses": 200,
+      "p50Ms": 481.02,
+      "p95Ms": 862.74,
+      "p99Ms": 918.02
+    },
+    {
+      "name": "200 identical-token draws (rate limiting expected)",
+      "requestsOrSessions": 200,
+      "elapsedSeconds": 0.875,
+      "statuses": {
+        "200": 4,
+        "429": 196
+      },
+      "expectedResponses": 200,
+      "p50Ms": 438.47,
+      "p95Ms": 791.77,
+      "p99Ms": 813.69
+    }
+  ],
+  "publicPort": 65307,
+  "adminPort": 65308,
+  "firstVisitAssets": [
+    "/assets/index-D85GVm0r.js",
+    "/assets/index-BBqXRSKp.css"
+  ],
+  "identicalTokenSameResult": true,
+  "acceptedSubmissions": 1301,
+  "completedInClient": 1301,
+  "recoveredAfterRetry": 0,
+  "dashboard": {
+    "available": 300,
+    "pending": 0,
+    "reserve": 300,
+    "participations": 1301,
+    "completed": 1301,
+    "normal": 299,
+    "hidden": 1,
+    "hiddenDrawn": 29,
+    "contributions": 1301,
+    "warning": false,
+    "status": "RUNNING",
+    "startedAt": "2026-12-02T05:41:59.630738+00:00",
+    "runtimeSeconds": 18
+  },
+  "consistencyViolations": {
+    "duplicateBlessingResults": 0,
+    "duplicateParticipationResults": 0,
+    "selfDraws": 0,
+    "missingCompletedResults": 0,
+    "foreignKeyErrors": 0
+  },
+  "integrity": "ok",
+  "databaseParticipations": 1301,
+  "databaseDraws": 1301
+}
